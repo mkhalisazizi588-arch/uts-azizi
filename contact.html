@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Azizi - Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Handlee&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Handlee', cursive; background-color: #fafafa; }
+        .sketch-border { border: 2px solid #333333; box-shadow: 4px 4px 0px #333333; }
+        .navbar { border-bottom: 2px solid #333333; background-color: #ffffff !important; }
+        .title-line { border-bottom: 2px solid #333333; width: 100px; margin-bottom: 40px; }
+        
+        /* STYLE KAPSUL KARTU KONTAK YANG BESAR DAN AKTIF */
+        .contact-capsule {
+            border: 3px solid #333333;
+            border-radius: 50px;
+            padding: 25px 40px; /* Ukuran kotak besar & luas */
+            background-color: white;
+            display: flex;
+            align-items: center;
+            box-shadow: 5px 5px 0px #333333; /* Bayangan tebal sketsa */
+            transition: all 0.2s ease-in-out;
+        }
+        
+        /* Efek saat kursor berada di atas kotak */
+        .contact-capsule:hover { 
+            transform: translate(-3px, -3px); 
+            box-shadow: 8px 8px 0px #333333;
+            background-color: #f8f9fa;
+        }
+        
+        /* Ukuran ikon sosmed */
+        .contact-icon { 
+            font-size: 2.2rem; 
+            margin-right: 25px; 
+            color: #333333; 
+        }
+
+        /* Ukuran teks di dalam kotak */
+        .contact-capsule span {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-light navbar-light py-3">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3" href="index.html"> AZIZI </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link active fw-bold text-primary" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="achievement.html">Achievements</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+        <h2 class="fw-bold m-0 text-danger">Contact</h2>
+        <div class="title-line"></div>
+
+        <div class="row g-4">
+            <article class="col-md-6">
+                <a href="https://wa.me/6282273331776" target="_blank" class="contact-capsule text-decoration-none text-dark">
+                    <i class="bi bi-whatsapp contact-icon text-success"></i>
+                    <span>+62 822-7333-1776</span>
+                </a>
+            </article>
+
+            <article class="col-md-6">
+                <a href="mailto:mkhalisazizi588@gmail.com" class="contact-capsule text-decoration-none text-dark">
+                    <i class="bi bi-envelope contact-icon text-warning"></i>
+                    <span>mkhalisazizi588@gmail.com</span>
+                </a>
+            </article>
+
+            <article class="col-md-6">
+                <a href="https://instagram.com/khalis.azizi_" target="_blank" class="contact-capsule text-decoration-none text-dark">
+                    <i class="bi bi-instagram contact-icon text-danger"></i>
+                    <span>@khalis.azizi_</span>
+                </a>
+            </article>
+
+            <article class="col-md-6">
+                <a href="https://www.tiktok.com/@ajeje942" target="_blank" class="contact-capsule text-decoration-none text-dark">
+                    <i class="bi bi-tiktok contact-icon text-dark"></i>
+                    <span>@ajeje942</span>
+                </a>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5" style="border-top: 3px solid #333333;">
+        <div class="container"><p class="m-0 fs-5">2026 azizi. All rights reserved.</p></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
